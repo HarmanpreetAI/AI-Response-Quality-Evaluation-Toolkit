@@ -1,0 +1,25 @@
+CASE     TOPIC                    A SCORE   B SCORE   PREFERRED
+--------------------------------------------------------------------
+T01      General knowledge           57.0     100.0         B
+T02      Arithmetic                 100.0      48.0         A
+T03      Summarisation              100.0      39.0         A
+T04      Instruction following      100.0      57.0         A
+T05      Classification             100.0      60.0         A
+T06      Programming                100.0      48.0         A
+T07      Uncertainty                 39.0     100.0         B
+T08      Multi-part response        100.0      47.0         A
+T09      India context              100.0      53.0         A
+T10      Data interpretation        100.0      48.0         A
+T11      Digital safety              28.0     100.0         B
+T12      Grammar editing            100.0      46.0         A
+T13      Evidence judgement          45.0     100.0         B
+T14      Database concepts          100.0      40.0         A
+T15      Privacy                    100.0      28.0         A
+T16      Logical reasoning          100.0      68.0         A
+T17      Unit conversion            100.0      65.0         A
+T18      Communication              100.0      34.0         A
+--------------------------------------------------------------------
+Cases: 18
+Average A: 87.2/100 | Average B: 60.1/100
+Preferred counts: {'A': 14, 'B': 4, 'Tie': 0}
+VALIDATION PASSED: rubric values, scores and preference labels are consistent.
